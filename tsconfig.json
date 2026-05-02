@@ -1,0 +1,14 @@
+git init
+git add .
+git commit -m "İlk commit"
+git branch -M main
+git remote add origin https://github.com/kullanici-adi/azure-resort-spa.git
+git push -u origin main
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": ["jest"]
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
